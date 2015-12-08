@@ -17,8 +17,8 @@ Main distributions that meet these requirements are
 * Debian Jessie, Testing or Unstable
 * Gentoo
 * Fedora 21, 22 and 23
-* OpenSuse 13.2 and Tumbleweed
+* openSUSE 13.2 and Tumbleweed
 
-Derivatives of these distributions should work, aswell.
+Derivatives of these distributions should work, as well.
 
 If your distribution is not listed, please check the requirements yourself.
